@@ -1,19 +1,12 @@
-# DriverPass - System Analysis and Design Portfolio
+---
 
-## Project Reflection
+## CS 330 - Computational Graphics and Visualization Reflection
 
-### 1. Project Summary
-**Client:** DriverPass (a small company providing driver training and education services).  
-**System Type:** A web-based platform and automated management system designed to help student drivers prepare for their theoretical DMV exams and schedule practical, on-the-road training sessions. 
+### 1. How do I approach designing software?
+I start by breaking a system into modular pieces—separating rendering, shaders, geometry, and input—before wiring up interactions. Working on the 3D scene sharpened my planning around coordinate spaces, lighting/material structure, and relative file paths so a build doesn't break when moved. In future work, I'll keep folder layouts self-contained and document architecture choices upfront so code is easier to hand off or revisit.
 
-### 2. What I Did Particularly Well
-I excelled at thoroughly gathering and organizing both functional and non-functional requirements into a clean Business Requirements Document. Translating raw client expectations into clear, structured parameters ensured that the technical scope was well-defined before moving into system design. 
+### 2. How do I approach developing programs?
+I build incrementally and verify one layer at a time—getting geometry on screen first, then textures, camera controls, and collision/state logic. Iteration mattered most when tracking down broken includes, archive extraction issues, and mismatched configurations across milestones. Over the course of the project, I shifted from patching symptoms to isolating root causes in the build output and keeping changes scoped to small, testable steps.
 
-### 3. Areas for Revision & Improvement
-If I could revise one part of these documents, I would refine the UML Use Case and Activity Diagrams to better capture all complex interactions. In future projects, I would spend more time mapping out boundary conditions upfront to ensure every operational dependency is visually accounted for from the start.
-
-### 4. Interpreting User Needs and System Design
-I interpreted user needs by meticulously breaking down the client requirements into granular components to ensure no expectations were overlooked. Considering user needs is the single most critical factor in systems design because an application fails if it does not solve the client’s actual operational pain points.
-
-### 5. Approach to Software Design & Future Strategies
-My approach to designing software relies on a structured, top-down strategy: establishing a rigid requirements foundation, breaking high-level business goals into functional modules, and using visual UML modeling to map out object relationships clearly before implementation.
+### 3. How can computer science help me in reaching my goals?
+Computational graphics builds practical mental models for spatial math, performance trade-offs, and debugging complex state—skills that carry straight into upper-level CS courses and systems work. Professionally, combining low-level troubleshooting and hardware/network experience with structured software practices helps bridge field diagnostics, industrial controls/instrumentation, and infrastructure roles.
